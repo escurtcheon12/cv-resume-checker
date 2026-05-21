@@ -2,9 +2,9 @@
 
 A minimalist, disposable, and stateless web application designed to provide instant, AI-powered feedback on your CV or Resume.
 
-![alt text](assets/ui/upload.png)
-![alt text](assets/ui/processing.png)
-![alt text](assets/ui/cv_result.png)
+<img src="assets/ui/upload.png" width="400">
+<img src="assets/ui/processing.png" width="400">
+<img src="assets/ui/cv_result.png" width="400">
 
 ## 🎯 Purpose
 
